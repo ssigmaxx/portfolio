@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abhishek Bhardwaj — Software Developer</title>
+  <meta name="description" content="Portfolio of Abhishek Bhardwaj, software developer.">
+  <link rel="canonical" href="https://abhishekbhardwaj.de/">
+  <meta property="og:title" content="Abhishek Bhardwaj — Software Developer">
+  <meta property="og:description" content="Portfolio of Abhishek Bhardwaj, software developer.">
+  <meta property="og:url" content="https://abhishekbhardwaj.de/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top">AB</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <button id="theme" aria-label="Toggle theme">◐</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Hi, I'm</p>
+      <h1>Abhishek Bhardwaj</h1>
+      <p class="lead">Software developer building reliable, well-crafted software.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See my work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>Write 2–3 sentences about yourself: what you build, what you enjoy, and where you're based.</p>
+      <ul class="chips">
+        <li>JavaScript / TypeScript</li><li>Python</li><li>React</li>
+        <li>Node.js</li><li>SQL</li><li>Git &amp; CI/CD</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Project One</h3>
+          <p>Short description of the problem, your solution, and the impact.</p>
+          <p class="tags">React · Node.js</p>
+          <a href="#">Code ↗</a> <a href="#">Live ↗</a>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p>Short description of the problem, your solution, and the impact.</p>
+          <p class="tags">Python · PostgreSQL</p>
+          <a href="#">Code ↗</a>
+        </article>
+        <article class="card">
+          <h3>Project Three</h3>
+          <p>Short description of the problem, your solution, and the impact.</p>
+          <p class="tags">TypeScript · AWS</p>
+          <a href="#">Code ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="job"><span>2023 — Present</span><div><h3>Role, Company</h3><p>What you did and achieved.</p></div></div>
+      <div class="job"><span>2021 — 2023</span><div><h3>Role, Company</h3><p>What you did and achieved.</p></div></div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Open to opportunities and interesting projects.</p>
+      <p><a href="mailto:hello@abhishekbhardwaj.de">hello@abhishekbhardwaj.de</a></p>
+      <p><a href="https://github.com/">GitHub</a> · <a href="https://linkedin.com/">LinkedIn</a></p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Abhishek Bhardwaj</footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const root = document.documentElement, saved = localStorage.getItem('theme');
+    if (saved) root.dataset.theme = saved;
+    document.getElementById('theme').onclick = () => {
+      const dark = (root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark';
+      root.dataset.theme = dark ? 'light' : 'dark';
+      localStorage.setItem('theme', root.dataset.theme);
+    };
+  </script>
+</body>
+</html>
