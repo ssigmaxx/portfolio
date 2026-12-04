@@ -15,3 +15,9 @@ Static portfolio: plain HTML/CSS, no build step. Edit `index.html`, push, done.
    (apex `A 75.2.60.5`, `CNAME www → <site>.netlify.app`) or its nameservers. HTTPS is automatic.
 
 .de domains need valid nameservers before they resolve; DNS changes can take up to a few hours.
+
+## Deploy (Vercel)
+1. Add New → Project → import this repo. Framework preset: Other, no build command, output directory `.`.
+2. Settings → Domains → add `abhishekbhardwaj.de` and `www.abhishekbhardwaj.de`, then add the DNS records Vercel shows
+   (typically apex `A 76.76.21.21`, `CNAME www → cname.vercel-dns.com`).
+3. Security headers are configured in `vercel.json` (the `_headers` file is for Cloudflare/Netlify).
